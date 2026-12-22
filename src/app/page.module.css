@@ -22,7 +22,7 @@
 .heroBg { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,26,40,0.92) 0%, rgba(12,26,40,0.78) 42%, rgba(12,26,40,0.35) 100%), url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat; }
 .heroInner { position: relative; min-height: 640px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 40px; align-items: end; padding-top: 56px; }
 .heroCopy { padding: 52px 0 72px; align-self: center; }
-.eyebrow { display: inline-flex; align-items: center; gap: 14x; font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 24px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 24px; }
 .eyebrow::before { content: ""; width: 42px; height: 1px; background: var(--gold); }
 .hero h1 { margin: 0; font-family: var(--font-display), Georgia, serif; font-size: clamp(42px, 5.8vw, 74px); line-height: 1.06; font-weight: 700; max-width: 760px; }
 .hero h1 span { color: var(--gold-soft); }
@@ -60,6 +60,7 @@
 .centered .sectionEyebrow::after { content: ""; width: 42px; height: 1px; background: var(--gold); }
 .sectionHead h2 { margin: 0; font-family: var(--font-display), Georgia, serif; font-size: clamp(34px, 4.5vw, 50px); line-height: 1.15; color: var(--navy); }
 .sectionNavy .sectionHead h2 { color: #fff; }
+.goldEyebrow { color: var(--gold-soft); }
 .sectionHead p { margin: 18px 0 0; font-size: 18px; color: var(--muted); line-height: 1.8; }
 .sectionNavy .sectionHead p { color: #c9d5dd; }
 
@@ -100,7 +101,7 @@
 .ward { padding: 28px 20px; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.03); text-align: center; }
 .wardName { font-family: var(--font-display), Georgia, serif; font-size: 22px; color: #fff; margin-bottom: 8px; }
 .wardLabel { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #aebbc5; font-weight: 700; }
-.ward.home { border-color: rgba(201,162,74,0.6); background: rgba(201,162,74,0.08); }
+.wardHome { border-color: rgba(201,162,74,0.6); background: rgba(201,162,74,0.08); }
 .wardHome .wardLabel { color: var(--gold-soft); }
 
 /* ==== CTA ==== */
@@ -138,7 +139,10 @@
   .wardsGrid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 760px) {
-  .nav { display: none; }
+  .headerInner { align-items: flex-start; flex-direction: column; padding-top: 14px; padding-bottom: 14px; gap: 12px; }
+  .nav { width: 100%; display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 11px; }
+  .nav a { padding: 5px 0; }
+  .navCta { margin-left: 0; padding: 7px 12px; }
   .heroBg {
     background: linear-gradient(180deg, rgba(12,26,40,0.72) 0%, rgba(12,26,40,0.88) 55%, rgba(12,26,40,0.96) 100%),
       url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
@@ -160,6 +164,8 @@
 }
 @media (max-width: 480px) {
   .container { padding: 0 20px; }
+  .brandName { font-size: 17px; }
+  .nav { column-gap: 14px; font-size: 10px; }
   .trustGrid, .wardsGrid { grid-template-columns: 1fr; }
   .trustItem { border-right: 0; border-bottom: 1px solid var(--line); }
   .trustItem:last-child { border-bottom: 0; }

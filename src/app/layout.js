@@ -16,7 +16,7 @@ const sourceSans = Source_Sans_3({
 export const metadata = {
   title: "Moses Budamba Mudavadi | For Westlands MP 2027",
   description:
-    "Official campaign profile of Moses Budamba Mudavadi, aspiring Member of Parliament for Westlands Constituency, 2027.",
+    "Introductory campaign profile for Moses Budamba Mudavadi and the 2027 Westlands Constituency parliamentary contest.",
 };
 
 export default function RootLayout({ children }) {

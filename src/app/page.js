@@ -257,7 +257,7 @@ export default function Home() {
           </div>
           <div className={styles.footerBottom}>
             <p>
-              © {new Date().getFullYear()} Moses Budamba Mudavadi. Campaign information should
+              © 2026 Moses Budamba Mudavadi. Campaign information should
               be checked against official sources before publication.
             </p>
             <p>Westlands · Nairobi</p>
